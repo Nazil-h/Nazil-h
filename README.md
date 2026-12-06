@@ -41,7 +41,7 @@ Information Technology (Teknologi Informasi) student at **Institut Teknologi Sep
 
 ## 📫 Connect With Me
 - LinkedIn: [www.linkedin.com/in/muhammad-haqqi-nazili]
-- Email: [haqqi-nazili-work@gmail.com]
+- Email: [haqqi.nazili.work@gmail.com]
 
 <!-- Optional: GitHub stats cards
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight)
